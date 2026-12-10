@@ -74,7 +74,7 @@ export function LongitudeTile() {
         return col >= lo && col <= hi;
       });
       const label = moved
-        ? `Longitude brush ${formatLon(colLon(lo) - 2)}–${formatLon(colLon(hi) + 2)}`
+        ? `Longitude brush ${formatLon(colLon(lo) - 2)}-${formatLon(colLon(hi) + 2)}`
         : `Longitude bar ${formatLon(colLon(lo))}`;
       useAppStore.getState().selectCells(picked, current.mode, label);
     };

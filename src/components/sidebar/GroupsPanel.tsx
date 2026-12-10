@@ -58,7 +58,7 @@ export function GroupsPanel() {
           />
         ))}
         {groups.length === 0 && (
-          <div className="empty">Select cells on the map, then press <kbd>G</kbd> to create a named group (e.g. “Africa + South America”).</div>
+          <div className="empty">Select cells on the map, then press <kbd>G</kbd> to create a named group (e.g. "Africa + South America").</div>
         )}
       </div>
       {groups.length > 0 && <p className="panel-help">Click: select · Double-click: rename · Drag up/down: reorder · Drag out: onto the map or the comparison tile.</p>}
@@ -96,8 +96,8 @@ function GroupRow({ group: g, editing, setEditing, style, dragging, onPointerDow
       { label: 'Select cells', onSelect: () => s().selectCells(g.cells, 'replace', `Select "${g.name}"`) },
       { label: 'Add to selection', shortcut: 'Shift+click', onSelect: () => s().selectCells(g.cells, 'add', `Select "${g.name}"`) },
       { separator: true },
-      { label: 'Rename…', shortcut: 'Double-click', onSelect: () => setEditing(g.id) },
-      { label: 'Change colour…', onSelect: () => colorMenu(e.clientX, e.clientY) },
+      { label: 'Rename...', shortcut: 'Double-click', onSelect: () => setEditing(g.id) },
+      { label: 'Change colour...', onSelect: () => colorMenu(e.clientX, e.clientY) },
       { label: g.visible ? 'Hide outline on map' : 'Show outline on map', onSelect: () => s().toggleGroupVisibility(g.id) },
       { label: 'Add selection to group', disabled: !hasSel, onSelect: () => s().addSelectionToGroup(g.id) },
       { label: 'Remove selection from group', disabled: !hasSel, onSelect: () => s().removeSelectionFromGroup(g.id) },

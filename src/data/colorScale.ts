@@ -1,5 +1,5 @@
 /**
- * Diverging blue → white → red scale (ColorBrewer RdBu), like the NASA maps.
+ * Diverging blue -> white -> red scale (ColorBrewer RdBu), like the NASA maps.
  * Values are clamped to [-COLOR_DOMAIN, +COLOR_DOMAIN] °C. A 256-entry lookup table
  * avoids interpolating colours for the 4,050 cells on every frame.
  */

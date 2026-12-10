@@ -1,6 +1,6 @@
 /**
  * Only one pointer gesture can be in progress at a time (rubber band, lasso, latitude line
- * drag, tile resize, external drag-and-drop…). The gesture registers its cancel function
+ * drag, tile resize, external drag-and-drop...). The gesture registers its cancel function
  * here so that the global Escape handler can abort it, and so that keyboard shortcuts such
  * as undo are ignored while a gesture is in progress.
  */

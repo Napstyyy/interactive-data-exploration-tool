@@ -14,7 +14,7 @@ const M = { l: 34, r: 8, t: 6, b: 20 };
 
 /**
  * Year × latitude heatmap (canvas: 146 × 45 rectangles) of the focus cells.
- * Gestures: click → set year; horizontal drag → scrub the year; vertical drag → brush a
+ * Gestures: click -> set year; horizontal drag -> scrub the year; vertical drag -> brush a
  * latitude band, which selects those latitudes on the map (modifier keys apply).
  */
 export function HeatmapTile() {
@@ -143,7 +143,7 @@ export function HeatmapTile() {
           const r = cellRow(c);
           return r >= lo && r <= hi;
         });
-        st.selectCells(picked, current.mode, `Latitude brush ${formatLat(rowLat(lo) - 2)}–${formatLat(rowLat(hi) + 2)}`);
+        st.selectCells(picked, current.mode, `Latitude brush ${formatLat(rowLat(lo) - 2)}-${formatLat(rowLat(hi) + 2)}`);
       }
     };
     const cancel = () => {

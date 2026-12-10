@@ -14,7 +14,7 @@ export async function loadGrid(): Promise<Grid> {
 }
 
 /**
- * Converts the verbose JSON (≈590,000 {year, value} objects) into one flat Float32Array.
+ * Converts the verbose JSON (~590,000 {year, value} objects) into one flat Float32Array.
  * This is done once; every view then reads typed arrays, which keeps the app smooth.
  */
 export function buildGrid(raw: TempAnomalyData): Grid {

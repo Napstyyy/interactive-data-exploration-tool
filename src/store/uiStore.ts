@@ -7,7 +7,7 @@ import { create } from 'zustand';
  * the selection preview counter, the context menu, toasts and dialogs.
  *
  * The geometry of a gesture in progress (rubber-band rectangle, lasso points, brush
- * extent…) is kept even more locally, in refs of the component that owns the gesture.
+ * extent...) is kept even more locally, in refs of the component that owns the gesture.
  */
 export type DragPayload = { kind: 'group'; groupId: string } | { kind: 'latline' } | { kind: 'selection' };
 export type DropTargetId = 'map' | 'compare';

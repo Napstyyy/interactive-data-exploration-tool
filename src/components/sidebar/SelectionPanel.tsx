@@ -48,7 +48,7 @@ export function SelectionPanel() {
           <span>mean {year}</span>
         </div>
         <div>
-          <strong>{Number.isFinite(trend) ? `${trend >= 0 ? '+' : ''}${trend.toFixed(2)}` : '—'}</strong>
+          <strong>{Number.isFinite(trend) ? `${trend >= 0 ? '+' : ''}${trend.toFixed(2)}` : '-'}</strong>
           <span>°C/decade since 1980</span>
         </div>
       </div>

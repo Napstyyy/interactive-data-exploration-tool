@@ -85,7 +85,7 @@ export function CompareTile() {
                 <span className="compare-name">
                   {g.name}
                   <small>
-                    {formatAnomaly(v)} · {Number.isFinite(trend) ? `${trend >= 0 ? '+' : ''}${trend.toFixed(2)} °C/dec.` : '—'}
+                    {formatAnomaly(v)} · {Number.isFinite(trend) ? `${trend >= 0 ? '+' : ''}${trend.toFixed(2)} °C/dec.` : '-'}
                   </small>
                 </span>
                 <button className="icon-btn" onClick={() => removeFromComparison(g.id)} title="Remove from comparison" aria-label={`Remove ${g.name}`}>

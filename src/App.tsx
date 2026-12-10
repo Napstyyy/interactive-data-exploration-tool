@@ -40,7 +40,7 @@ export default function App() {
           ) : (
             <>
               <div className="spinner" aria-hidden />
-              <p>Loading the local NASA GISTEMP snapshot (4,050 cells × 146 years)…</p>
+              <p>Loading the local NASA GISTEMP snapshot (4,050 cells × 146 years)...</p>
             </>
           )}
         </div>

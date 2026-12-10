@@ -167,7 +167,7 @@ export const createDocSlice: StateCreator<AppState, [['zustand/persist', unknown
       const g = group(id);
       const clean = name.trim();
       if (!g || !clean || clean === g.name) return;
-      updateGroup(id, `Rename "${g.name}" → "${clean}"`, (x) => ({ ...x, name: clean }));
+      updateGroup(id, `Rename "${g.name}" to "${clean}"`, (x) => ({ ...x, name: clean }));
     },
     recolorGroup: (id, color) => {
       const g = group(id);
@@ -224,7 +224,7 @@ export const createDocSlice: StateCreator<AppState, [['zustand/persist', unknown
       const line = doc.latLines.find((l) => l.id === id);
       const snapped = snapLat(lat);
       if (!line || line.lat === snapped) return;
-      commit(`Move latitude line ${formatLat(line.lat)} → ${formatLat(snapped)}`, {
+      commit(`Move latitude line ${formatLat(line.lat)} to ${formatLat(snapped)}`, {
         ...doc,
         latLines: doc.latLines.map((l) => (l.id === id ? { ...l, lat: snapped } : l)),
       });

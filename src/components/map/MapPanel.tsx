@@ -45,7 +45,7 @@ export function MapPanel() {
           <button onClick={resetViewport} title="Reset view (0)">Reset</button>
         </div>
         <div className="legend" aria-label="Colour legend">
-          <span className="legend-title">Anomaly vs 1951–1980</span>
+          <span className="legend-title">Anomaly vs 1951-1980</span>
           <div className="legend-bar" style={{ background: LEGEND_GRADIENT }} />
           <div className="legend-ticks">
             <span>−{COLOR_DOMAIN}</span>

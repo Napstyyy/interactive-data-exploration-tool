@@ -5,7 +5,7 @@ import { useGrid, useYearIndex } from '../../store/selectors';
 import { useUiStore } from '../../store/uiStore';
 
 const HINTS: Record<string, string> = {
-  select: 'Drag: rubber-band · Click: select cell · Drag a selected cell: move selection (drop it on “Group comparison” to compare)',
+  select: 'Drag: rubber-band · Click: select cell · Drag a selected cell: move selection (drop it on "Group comparison" to compare)',
   lasso: 'Drag: lasso · Click: select cell · Drag a selected cell: move selection',
   pan: 'Drag: pan · Wheel: zoom',
 };

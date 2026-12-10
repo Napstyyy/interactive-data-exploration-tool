@@ -89,7 +89,7 @@ export function TileGrid() {
           </TileFrame>
         ))}
         {visible.length === 0 && (
-          <div className="tile-empty">All views are hidden. Show them from the “Views” panel or with keys 1–4.</div>
+          <div className="tile-empty">All views are hidden. Show them from the "Views" panel or with keys 1-4.</div>
         )}
       </div>
     </TileMoveContext.Provider>

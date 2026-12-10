@@ -6,7 +6,7 @@ import type { Group, LatLine } from '../../store/types';
 import type { Highlight } from '../../store/uiStore';
 import { cellPixels, cellScreenRect, latToY, lonToX, zoomLevel, type MapGeom } from './viewport';
 
-/** earth.png covers 180°W–180°E and 90°S–84°N (measured on the image). */
+/** earth.png covers 180°W-180°E and 90°S-84°N (measured on the image). */
 const IMAGE_TOP_LAT = 84;
 const IMAGE_BOTTOM_LAT = -90;
 

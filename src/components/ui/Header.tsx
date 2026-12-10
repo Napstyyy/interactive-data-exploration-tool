@@ -23,7 +23,7 @@ export function Header() {
         <span className="brand-logo" aria-hidden>🌡</span>
         <div>
           <h1>Global Temperature Viewer</h1>
-          <p>NASA GISTEMP · 4°×4° anomalies vs 1951–1980 · 1880–2025</p>
+          <p>NASA GISTEMP · 4°×4° anomalies vs 1951-1980 · 1880-2025</p>
         </div>
       </div>
       <div className="header-actions">
