@@ -59,7 +59,7 @@ src/
     tiles/      TileGrid (move/resize), LineChart, TimeSeries, Longitude, Heatmap, Compare tiles
     sidebar/    Selection, Groups, Latitude lines, Views, History panels
     ui/         Header, context menu, drag ghost, shortcuts dialog, toast
-deliverables/   architecture diagram, functionality table, screenshot, paper prototype, individual reports
+deliverables/   submission files (listed below)
 ```
 
 Key points (details in `deliverables/architecture.pdf`):
@@ -74,3 +74,15 @@ Key points (details in `deliverables/architecture.pdf`):
 - **Performance.** The 590,000 values sit in one `Float32Array`. The map and the heatmap are canvases redrawn
   in `requestAnimationFrame`. Components use fine-grained selectors, aggregations are memoised by cell-array
   identity, and localStorage writes are debounced.
+
+## Deliverables (`deliverables/`)
+
+| File | Content |
+|---|---|
+| `README.md` | This file (how to run the project, where the data snapshot is) |
+| `architecture.pdf` | Updated software architecture diagram: stores, selector subscriptions, transient state |
+| `paper_prototype.pdf` | Original paper prototype (scan) |
+| `screenshot_final_interface.jpg` | Screen capture of the final interface |
+| `functionalities.pdf` | List of implemented functionalities (table of the assignment) |
+| `rapport_Anderson_Adarve_Valencia_FR.pdf` | Individual report, Anderson Adarve Valencia |
+| `rapport_Mateo_Giraldo_Arboleda_FR.pdf` | Individual report, Mateo Giraldo Arboleda |
