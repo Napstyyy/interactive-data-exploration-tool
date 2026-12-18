@@ -1,5 +1,7 @@
 # Global Temperature Viewer: Interactive Data Exploration Tool (P2)
 
+**Authors:** Mateo Giraldo Arboleda and Anderson Adarve Valencia (IMT Atlantique, UE ISI 2026-2027)
+
 > Copy of the project's root `README.md`. All paths below are relative to the project root (the parent of this `deliverables/` folder).
 
 Final project of UE ISI 2026-2027 (IMT Atlantique). A web application for exploring the NASA GISTEMP

@@ -1,5 +1,7 @@
 # Global Temperature Viewer: Interactive Data Exploration Tool (P2)
 
+**Authors:** Mateo Giraldo Arboleda and Anderson Adarve Valencia (IMT Atlantique, UE ISI 2026-2027)
+
 Final project of UE ISI 2026-2027 (IMT Atlantique). A web application for exploring the NASA GISTEMP
 temperature anomalies (1880-2025) by **direct manipulation**. You select areas and latitudes on a world map
 and compare them in linked views.
